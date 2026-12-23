@@ -61,6 +61,8 @@ Retrieval and matching defects, fixed and re-verified:
 - The Swift mirror of the stamp-duty function can overflow `Int64`.
 - The slot recogniser needs a duct noun before it attaches the fire-damper rule.
 
+A further round with the model in the loop (December 2026) has found more engine and answer defects; this list will be updated when that round closes and the fixes are verified.
+
 ## 6. What is not claimed
 
 - No rule has been reviewed by a qualified professional.
