@@ -1,0 +1,22 @@
+EVALUATION LICENCE
+
+Copyright (c) 2026 HKMAC AI. All rights reserved.
+
+Permission is granted to any person who receives this repository to read it, clone it and
+run it for the sole purpose of evaluating Hokma 核碼 / Vault AI and the claims made about
+its Lean rule library.
+
+No other rights are granted. In particular, you may not:
+
+  - use the sample rules, definitions or proofs, or any part of them, in any other product,
+    service, model, dataset or publication;
+  - redistribute this repository, in whole or in part, except inside the organisation that
+    received it for the evaluation;
+  - remove or alter this licence, the copyright notice or the attribution to HKMAC AI.
+
+This repository is provided "as is", without warranty of any kind, express or implied. The
+rule output described here is an aid and is not legal, engineering or medical advice. The
+evaluation licence does not grant any licence to the Vault AI application or to the full
+rule library.
+
+For any other use, contact HKMAC AI at enterprise@hokma.build.
